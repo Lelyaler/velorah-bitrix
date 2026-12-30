@@ -1,0 +1,9 @@
+# Never commit proprietary 1C-Bitrix core or runtime uploads
+bitrix/
+upload/
+.env
+.DS_Store
+node_modules/
+vendor/
+*.log
+*.sql.gz

@@ -1,0 +1,14 @@
+{
+    "name": "lelyaler/velorah-bitrix",
+    "description": "VELORAH Digital Atelier — Multi-page RU/EN 1C-Bitrix D7 engineering project (IBlocks, Highload Blocks, TaggedCache, D7 AJAX Controllers, Schema.org SEO module)",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Velorah\\Core\\": "modules/velorah.core/lib/"
+        }
+    }
+}

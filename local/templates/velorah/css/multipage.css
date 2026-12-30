@@ -1,0 +1,680 @@
+/* ==========================================================================
+   VELORAH — Multi-page Dark Luxury Components for 1C-Bitrix D7
+   ========================================================================== */
+
+.vl-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.vl-section {
+  padding: 72px 0 112px;
+}
+
+.nav__link.is-current {
+  color: #ffffff;
+}
+
+.dropdown__link--all {
+  margin-top: 6px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* Language Switch Pill */
+.vl-lang-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.vl-lang-pill__link {
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.vl-lang-pill__link:hover {
+  color: #ffffff;
+}
+
+.vl-lang-pill__link.is-active {
+  background: #ffffff;
+  color: #050507;
+}
+
+.vl-footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Inner Page Hero */
+.vl-page-hero {
+  padding: 148px 0 64px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: radial-gradient(circle at 18% 0%, rgba(124, 92, 255, 0.16), transparent 52%);
+}
+
+.vl-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 20px;
+}
+
+.vl-breadcrumbs a {
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+}
+
+.vl-breadcrumbs a:hover {
+  color: #ffffff;
+}
+
+.vl-breadcrumbs__current {
+  color: #ffffff;
+}
+
+.vl-page-hero__title {
+  margin-top: 16px;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  color: #ffffff;
+  max-width: 900px;
+}
+
+.vl-page-hero__desc {
+  margin-top: 18px;
+  font-size: 1.08rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.66);
+  max-width: 680px;
+}
+
+/* Linked Work Cards */
+.work-card--linked {
+  padding: 0;
+}
+
+.work-card__anchor {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.work-card__cta {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.6);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.work-card--linked:hover .work-card__cta {
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+/* Filter Bar (D7 AJAX Controller) */
+.vl-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  margin-bottom: 36px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.vl-filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vl-chip {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.vl-chip:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+}
+
+.vl-chip.is-active {
+  background: #ffffff;
+  color: #050507;
+  border-color: #ffffff;
+}
+
+.vl-filter-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.vl-select {
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: #101015;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.vl-filter-count {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* Metrics Strip */
+.vl-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 56px;
+}
+
+.vl-metric-card {
+  padding: 28px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.vl-metric-card__val {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.vl-metric-card__label {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* Case & Article Detail Layout */
+.vl-detail-cover {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 48px;
+}
+
+.vl-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.85fr);
+  gap: 36px;
+  align-items: start;
+}
+
+.vl-glass-card {
+  padding: 34px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 24px;
+}
+
+.vl-glass-card__title {
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 14px;
+}
+
+.vl-prose {
+  font-size: 1rem;
+  line-height: 1.78;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.vl-prose p + p {
+  margin-top: 14px;
+}
+
+.vl-tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vl-tag {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.vl-quote {
+  padding: 30px;
+  border-left: 3px solid #ffffff;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 0 18px 18px 0;
+  margin: 28px 0;
+}
+
+.vl-quote__text {
+  font-size: 1.15rem;
+  line-height: 1.65;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.vl-quote__author {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* Services Grid */
+.vl-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.vl-service-card {
+  display: flex;
+  flex-direction: column;
+  padding: 36px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.vl-service-card:hover {
+  border-color: rgba(255, 255, 255, 0.25);
+  transform: translateY(-4px);
+}
+
+.vl-service-card__num {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.45);
+  margin-bottom: 14px;
+}
+
+.vl-service-card__title {
+  font-size: 1.55rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.vl-service-card__desc {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 20px;
+}
+
+.vl-service-card__footer {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Interactive Project Budget Calculator */
+.vl-calc-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.85fr);
+  gap: 28px;
+  align-items: start;
+  margin-top: 32px;
+}
+
+.vl-calc-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vl-check-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.vl-check-card:hover {
+  border-color: rgba(255, 255, 255, 0.26);
+}
+
+.vl-check-card input {
+  width: 18px;
+  height: 18px;
+  accent-color: #ffffff;
+}
+
+.vl-check-card__left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+}
+
+.vl-check-card__price {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.72);
+  white-space: nowrap;
+}
+
+.vl-calc-summary {
+  position: sticky;
+  top: 108px;
+  padding: 32px;
+  border-radius: 24px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.vl-calc-total {
+  font-size: 2.6rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+  margin: 8px 0 4px;
+}
+
+.vl-calc-weeks {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 24px;
+}
+
+/* Pricing 3-Column Override */
+.pricing__grid--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+/* Journal Grid */
+.vl-journal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.vl-article-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 22px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.vl-article-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.vl-article-card__img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.vl-article-card__body {
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.vl-article-card__meta {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 10px;
+}
+
+.vl-article-card__title {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #ffffff;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+
+.vl-article-card__desc {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.62);
+  margin-bottom: 16px;
+}
+
+/* Tables (Awards & Comparison) */
+.vl-table-wrap {
+  overflow-x: auto;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.vl-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.vl-table th,
+.vl-table td {
+  text-align: left;
+  padding: 18px 22px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.vl-table th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.vl-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Brief Form */
+.vl-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.vl-field {
+  margin-bottom: 16px;
+}
+
+.vl-field label {
+  display: block;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 8px;
+}
+
+.vl-input {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.vl-input:focus {
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.vl-input option {
+  background: #101015;
+  color: #ffffff;
+}
+
+.vl-feedback {
+  display: none;
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.vl-feedback.is-success {
+  display: block;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #6ee7b7;
+}
+
+.vl-feedback.is-error {
+  display: block;
+  background: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  color: #fca5a5;
+}
+
+/* FAQ Accordion */
+.vl-faq {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vl-faq details {
+  padding: 20px 24px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.vl-faq summary {
+  cursor: pointer;
+  font-weight: 500;
+  color: #ffffff;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.vl-faq summary::after {
+  content: '+';
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.vl-faq details[open] summary::after {
+  content: '−';
+}
+
+.vl-faq p {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 14px;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* Team Cards */
+.vl-team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .pricing__grid--3,
+  .vl-metrics-grid,
+  .vl-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .vl-detail-grid,
+  .vl-calc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .vl-container {
+    padding: 0 20px;
+  }
+
+  .vl-services-grid,
+  .vl-journal-grid,
+  .vl-form-row,
+  .vl-metrics-grid,
+  .vl-team-grid,
+  .pricing__grid--3 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .vl-detail-cover {
+    height: 260px;
+  }
+}

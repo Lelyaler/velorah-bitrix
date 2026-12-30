@@ -1,0 +1,49 @@
+services:
+  db:
+    image: mariadb:10.11
+    restart: unless-stopped
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --sql-mode=
+      - --innodb-strict-mode=0
+      - --transaction-isolation=READ-COMMITTED
+      - --max-allowed-packet=64M
+    environment:
+      MARIADB_DATABASE: ${DB_NAME:-bitrix}
+      MARIADB_USER: ${DB_USER:-bitrix}
+      MARIADB_PASSWORD: ${DB_PASS:-bitrix_pass}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASS:-bitrix_root_pass}
+    volumes:
+      - bitrix_db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mariadb-admin", "ping", "-h", "localhost", "-u${DB_USER:-bitrix}", "-p${DB_PASS:-bitrix_pass}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  app:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${APP_PORT:-8095}:80"
+    environment:
+      DB_HOST: db
+      DB_NAME: ${DB_NAME:-bitrix}
+      DB_USER: ${DB_USER:-bitrix}
+      DB_PASS: ${DB_PASS:-bitrix_pass}
+      APP_URL: http://localhost:${APP_PORT:-8095}
+    volumes:
+      - bitrix_html_data:/var/www/html
+      - ./local:/var/www/html/local
+      - ./public:/var/www/public-src
+      - ./scripts:/var/www/scripts
+
+volumes:
+  bitrix_db_data:
+  bitrix_html_data:
